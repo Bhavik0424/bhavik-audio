@@ -53,6 +53,8 @@ const Footer = (): JSX.Element => {
             are devoted to helping you get the most out of personal audio. Come
             and visit our demo facility - we’re open 7 days a week.
           </Text>
+          <Text variant="darkBackground">Made by Mr.Ajay Zodge & Mr.Bhavik koli</Text>
+          <Text variant="darkBackground">Contact us @9372729996</Text>
           <Text variant="darkBackground" gridArea={{ sm: 'b' }}>
             Copyright 2021. All Rights Reserved
           </Text>

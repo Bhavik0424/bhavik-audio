@@ -155,7 +155,7 @@ const CheckoutForm = (): JSX.Element => {
               errors={errors.ZIPCode}
               label="ZIP Code"
               type="email"
-              placeholder="10001"
+              placeholder="000000"
               gridArea={{ sm: 'b' }}
             />
             <FormField
@@ -165,7 +165,7 @@ const CheckoutForm = (): JSX.Element => {
               aria-invalid={errors.city ? 'true' : 'false'}
               errors={errors.city}
               label="City"
-              placeholder="New York"
+              placeholder="Panvel"
               gridArea={{ sm: 'c' }}
             />
             <FormField
@@ -175,7 +175,7 @@ const CheckoutForm = (): JSX.Element => {
               aria-invalid={errors.country ? 'true' : 'false'}
               errors={errors.country}
               label="Country"
-              placeholder="United States"
+              placeholder="India"
               gridArea={{ sm: 'd' }}
             />
           </SimpleGrid>

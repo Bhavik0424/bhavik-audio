@@ -2,9 +2,11 @@ import { Box, Container, Heading, Text, Button } from '@chakra-ui/react'
 import Link from 'next/link'
 import { motion } from 'framer-motion'
 
+// Chakra's motion utility wraps the components correctly
+const MotionBox = motion(Box)
+const MotionContainer = motion(Container)
+
 const Hero = (): JSX.Element => {
-  const MotionBox = motion(Box)
-  const MotionContainer = motion(Container)
   return (
     <MotionBox
       position="relative"
@@ -14,11 +16,14 @@ const Hero = (): JSX.Element => {
       pt={{ base: '6rem', sm: '8rem', lg: '10rem' }}
       pb="7rem"
       textAlign={{ base: 'center', lg: 'left' }}
+      initial={{ opacity: 0 }}
+      animate={{ opacity: 1 }}
+      transition={{ delay: 0.5, duration: 2 }} // Chakra UI accepts this format
     >
       <MotionBox
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
-        transition={{ delay: 0.5, duration: '2' }}
+        transition={{ delay: 0.5, duration: 2 }}
         _after={{
           content: "''",
           position: 'absolute',
@@ -46,8 +51,8 @@ const Hero = (): JSX.Element => {
         animate={{
           opacity: 1,
           transition: {
-            delay: '1.5',
-            duration: '2',
+            delay: 1.5,
+            duration: 2,
           },
         }}
       >

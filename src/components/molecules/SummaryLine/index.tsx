@@ -21,7 +21,7 @@ const SummaryLine: React.FC<SummaryLineProps> = (props): JSX.Element => {
         fontSize="1.125rem"
         color={grandTotal ? 'accent' : 'black'}
       >
-        $ {amount.toLocaleString('en-US')}
+        ₹ {amount.toLocaleString('en-US')}
       </Text>
     </HStack>
   )

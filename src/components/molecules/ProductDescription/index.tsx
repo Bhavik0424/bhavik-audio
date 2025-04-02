@@ -74,7 +74,7 @@ const ProductDescription = ({ product }: { product: Product }): JSX.Element => {
         fontSize="1.125rem"
         color="black"
       >
-        $ {product?.price?.toLocaleString('en-US')}
+        ₹ {product?.price?.toLocaleString('en-US')}
       </Text>
       <HStack
         spacing={{ base: '1rem' }}

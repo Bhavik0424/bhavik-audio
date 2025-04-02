@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "NODE_OPTIONS=--openssl-legacy-provider next build",
+    "build": "set NODE_OPTIONS=--openssl-legacy-provider && next build",
     "start": "next start",
     "lint": "eslint --fix --ext .jsx,.js,.ts,.tsx ."
   },
@@ -20,7 +20,8 @@
     }
   },
   "dependencies": {
-    "@chakra-ui/react": "^1.6.3",
+    "@chakra-ui/react": "^1.8.9",
+    "@chakra-ui/system": "^2.6.2",
     "@chakra-ui/theme-tools": "^1.1.7",
     "@emotion/react": "^11",
     "@emotion/styled": "^11",
